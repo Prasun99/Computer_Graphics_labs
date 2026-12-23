@@ -1,0 +1,24 @@
+     Implementation of Digital Differential Analyzer (DDA) Line Drawing Algorithm
+Objective: 
+               To study the Digital Differential Analyzer (DDA) line drawing algorithm and a straight line is a drawn on a computer screen using pixels.
+Introduction:
+The Digital Differential Analyzer (DDA) algorithm is a line drawing algorithm used in computer graphics to draw a straight line between two given points.
+It works by calculating intermediate points between the starting point and ending point of a line. It uses the difference between the x-xooradinate and y-coordinate to determine the number of steps required to draw the line.
+Algorithm:
+1.	Start the program
+2.	Initialize the graphic system.
+3.	Input the starting coordinates(x1, y1).
+4.	Input the ending coordinate(x2, y2).
+5.	Calculate dx=x2-x1.
+6.	Calculate dy=y2-y1.
+7.	Find the number of steps using max(|dx|, |dy|).
+8.	Calculate xinc=dx/steps.
+9.	Calculate yinc=dy/steps.
+10.	Initialize x=x1 and y=y1.
+11.	Plot the pixel at the current coordinates.
+12.	Increase x by xinc and y by yinc.
+13.	Repeat until all steps are completed.
+14.	Close the graphics system.
+15.	Stop the program.
+Conclusion:
+From this experiment, we learned about the Digital Differential Analyxer(DDA) line drawing algorithm an dits implementation using C/C++. We succesfully implemented the straight line and DDA line . 

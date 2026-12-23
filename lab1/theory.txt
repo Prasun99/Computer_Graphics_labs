@@ -1,0 +1,25 @@
+Lab 1: Introduction to Graphics Programming in C
+Objectives
+•	To understand graphics mode and how to start and close it in C.
+•	To learn the screen coordinate system and the basic drawing functions of
+graphics.h
+•	To draw pixels, lines, rectangles, circles, ellipses, arcs and text using colours.
+
+Theory 
+Computer graphics is the creation and display of images using a computer. On a screen the image is made of tiny dots called pixels, and the number of pixels across and down is the resolution (for example 640 × 480). A normal C program runs in text mode and can only print characters. To draw shapes, theprogram must switch to graphics mode, where each pixel can be controlled separately.Screen coordinate system: the origin (0, 0) is at the top-left corner of the screen. The x value increases to the right and the y value increases downward, which is different from the graph paper used in mathematics.
+Basic steps of every graphics program:
+1. Include the graphics.h header file
+2. Start graphics mode with initgraph()
+3. Draw using functions such as putpixel() , line() , rectangle() and circle()
+4. Wait for a key press with getch() so the output stays visible
+5. Close graphics mode with closegraph().
+Output
+A blue screen showing a yellow pixel, a white line, a rectangle, a circle filled with red, an
+ellipse, an upper-half arc and the text Basic Shapes at the top. Paste the output
+screenshot here. Screen size seen: Max x = ____, Max y = ____.
+
+Conclusion
+In this lab we learned how to start and close graphics mode in C and how the screen
+coordinate system works. We used the functions of graphics.h to draw a pixel, line,
+rectangle, circle, ellipse, arc and text, and to set colours and fill a shape. This gives us the
+base for the next labs on line-drawing algorithms such as DDA and Bresenham.
